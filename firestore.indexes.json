@@ -1,0 +1,15 @@
+// Firestore indexes (required for compound queries)
+{
+  "indexes": [
+    {
+      "collectionGroup": "kelimeler",
+      "queryScope": "COLLECTION",
+      "fields": [
+        { "fieldPath": "dilId", "order": "ASCENDING" },
+        { "fieldPath": "seviye", "order": "ASCENDING" }
+      ]
+    }
+  ],
+  "fieldOverrides": []
+}
+

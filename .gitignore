@@ -1,0 +1,10 @@
+# Dependency installation (must be run outside sandbox / with network)
+# pnpm install  OR  npm install
+
+node_modules/
+dist/
+.env
+.env.local
+service-account.json
+*.log
+
