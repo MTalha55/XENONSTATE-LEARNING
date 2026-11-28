@@ -34,10 +34,10 @@ export async function fetchWords(dilId, seviye) {
 
   if (dilId === 'ingilizce') {
     const fileMap = {
-      'A1-A2': '/data/a1-a2.json',
-      'B1': '/data/b1.json',
-      'B2': '/data/b2.json',
-      'C1': '/data/c1.json'
+      'A1-A2': './data/a1-a2.json',
+      'B1': './data/b1.json',
+      'B2': './data/b2.json',
+      'C1': './data/c1.json'
     }
     const url = fileMap[seviye]
     if (url) {
@@ -66,10 +66,10 @@ export async function fetchAllErrorWords(uid, errorWordIds) {
   // Resolve local JSON word IDs (e.g. "A1-A2-0")
   if (localIds.length > 0) {
     const fileMap = {
-      'A1-A2': '/data/a1-a2.json',
-      'B1': '/data/b1.json',
-      'B2': '/data/b2.json',
-      'C1': '/data/c1.json'
+      'A1-A2': './data/a1-a2.json',
+      'B1': './data/b1.json',
+      'B2': './data/b2.json',
+      'C1': './data/c1.json'
     }
     const neededLevels = Array.from(new Set(localIds.map(id => id.replace(/-\d+$/, ''))))
     const levelData = {}

@@ -101,7 +101,7 @@ export default function LoginPage() {
         <div style={{ marginBottom: 28 }}>
           <div style={{ display: 'inline-flex', alignItems: 'center', justifyContent: 'center', marginBottom: 14 }}>
             <img
-              src="/img/logo.png"
+              src="./img/logo.png"
               alt="XENONSTATE LEARN"
               style={{ height: 140, width: 'auto', objectFit: 'contain' }}
             />

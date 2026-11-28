@@ -25,7 +25,7 @@ export default function Layout() {
       <nav className="navbar">
         <Link to="/" className="navbar-brand" style={{ gap: 14 }}>
           <img
-            src="/img/logo.png"
+            src="./img/logo.png"
             alt="XENONSTATE LEARNİNG"
             style={{
               height: 74,
@@ -92,7 +92,7 @@ export default function Layout() {
             </svg>
             {/* Ataturk Portrait */}
             <img
-              src="/img/ataturk.jpg"
+              src="./img/ataturk.jpg"
               alt="Mustafa Kemal Atatürk"
               style={{
                 width: 44, height: 44, borderRadius: '50%',
